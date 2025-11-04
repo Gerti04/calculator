@@ -1,0 +1,76 @@
+/* App.css */
+
+body {
+  background-color: #000;
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.calculator {
+  background-color: #111;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px #00ffcc33;
+  width: 320px;
+}
+
+.screen {
+  background-color: #000;
+  color: #0f0;
+  font-size: 2rem;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: right;
+  margin-bottom: 20px;
+  box-shadow: inset 0 0 10px #00ffcc44;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button {
+  background-color: #222;
+  color: #fff;
+  border: none;
+  padding: 20px;
+  border-radius: 10px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+}
+
+button:hover {
+  background-color: #00ffcc;
+  color: #000;
+  transform: scale(1.05);
+}
+
+.equals {
+  background-color: #0f0;
+  color: #000;
+  grid-column: span 2;
+}
+
+.clear {
+  background-color: #f00;
+  color: #fff;
+  grid-column: span 2;
+}
+
+.result {
+  margin-top: 15px;
+  background-color: #0a0a0a;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 1.2rem;
+  box-shadow: inset 0 0 10px #00ffcc44;
+}
